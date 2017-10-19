@@ -3,43 +3,43 @@ prefix: /API
 
 ## Profiles
 prefix: /profiles
-### Get /:"Username"
+### Get /:username
 
-### Post /:"Username"/Friend
+### Post /:username/friend
 
-### Post /:"Username"/Delete
+### Post /:username/delete
 
-### Post /:"Username"/Request
+### Post /:username/request
 
-### Post /:"Username"/Accept
+### Post /:username/accept
 
 ## Users
-### Get /"User"
+### Get /:user
 
-### Get /Friends
+### Get /friends
 
-### Get /Users
+### Get /users
 
-### Put /"User"
+### Put /:user
 
-### Post /Users/Login
+### Post /user/login
 
-### Post /Users
+### Post /users
 
 ## Wishes
 prefix: /wishes
 ### Post /
 
-### Post /:"Wish"
+### Post /:wish
 
-### Post /:"Wish"/Claim
+### Post /:wish/claim
 
-### Post /:"Wish"/Unclaim
+### Post /:wish/unclaim
 
 ### Get /
 
-### Get /User/:"User"
+### Get /user/:user
 
-### Delete /:"Wish"
+### Delete /:wish
 
-### Get /Claimed
+### Get /claimed
