@@ -1,5 +1,5 @@
 # API
-prefix: /API
+prefix: /api
 
 ## Profiles
 prefix: /profiles
@@ -21,38 +21,37 @@ Accept friendship request from user with username
 ## Users
 ### Get
 #### /:user
-
+Get user with id
 #### /friends
-
+Get friends of current user
 #### /users
-
+Get all users
 ### Put
 #### /:user
-
+Update user with id
 ### Post
 #### /user/login
-
+Login user
 #### /users
-
+Add user
 ## Wishes
 prefix: /wishes
 ### Get
 
 #### /
-
+Get wishes of current user
 #### /user/:user
-
+Get wishes of user
 ### /claimed
-
+Get claimed wishes of current user
 ### Post 
-
 #### /
-
-#### /:wish
+Add wish of current user
 
 #### /:wish/claim
-
+Claim wish with id
 #### /:wish/unclaim
-
+Unclaim wish with id
 ### Delete 
 #### /:wish
+Remove wish with id
