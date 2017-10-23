@@ -3,43 +3,56 @@ prefix: /API
 
 ## Profiles
 prefix: /profiles
-### Get /:username
+### Get
 
-### Post /:username/friend
+#### /:username
 
-### Post /:username/delete
-
-### Post /:username/request
-
-### Post /:username/accept
+### Post
+ 
+#### /:username/friend
+Add user with username as friend to current user
+#### /:username/delete
+Remove friendship with user with username
+#### /:username/request
+Request to be friends with user with username
+#### /:username/accept
+Accept friendship request from user with username
 
 ## Users
-### Get /:user
+### Get
+#### /:user
 
-### Get /friends
+#### /friends
 
-### Get /users
+#### /users
 
-### Put /:user
+### Put
+#### /:user
 
-### Post /user/login
+### Post
+#### /user/login
 
-### Post /users
+#### /users
 
 ## Wishes
 prefix: /wishes
-### Post /
+### Get
 
-### Post /:wish
+#### /
 
-### Post /:wish/claim
+#### /user/:user
 
-### Post /:wish/unclaim
+### /claimed
 
-### Get /
+### Post 
 
-### Get /user/:user
+#### /
 
-### Delete /:wish
+#### /:wish
 
-### Get /claimed
+#### /:wish/claim
+
+#### /:wish/unclaim
+
+### Delete 
+#### /:wish
