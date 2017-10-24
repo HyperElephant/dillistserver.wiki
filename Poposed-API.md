@@ -5,89 +5,111 @@
 ## Users
 /users
 ### get:
-#### /current
-Get current user
+* /current
 
-#### /:user
-Get profile of user with username
+    Get current user
+* /:user
 
-#### /friends
-Get list of current user's friends
+    Get profile of user with username
 
-#### /users
-[possibly deprecated]
-Get all users
+* /friends
+
+    Get list of current user's friends
+
+* /users
+
+    [possibly deprecated]
+    Get all users
 
 ### post:
-#### /
-Register new user
+* /
 
-#### /login
-Login
+    Register new user
 
-#### /request/:user
-Request to be friends with user with username
+* /login
 
-#### /accept/:user
-Accept friend request from user with username
+    Login
+
+* /request/:user
+
+    Request to be friends with user with username
+
+* /accept/:user
+
+    Accept friend request from user with username
 
 ### put:
-#### /current
-Update current user
+* /current
+
+    Update current user
 
 ### delete:
-#### /friend/:user
-Remove friend with username from list of current user's friends 
+* /friend/:user
+
+    Remove friend with username from list of current user's friends 
 
 ## Wishes
 /wishes
 
 ### get:
-#### /
-Get current user's wishes
+* /
 
-#### /claimed
-Get wishes claimed by current user
+    Get current user's wishes
 
-#### /:user
-Get wishes of user with username
+* /claimed
+
+    Get wishes claimed by current user
+
+* /:user
+
+    Get wishes of user with username
 
 ### post:
-#### /
-Add wish of current user
+* /
 
-#### /claim/:wish
-Claim wish with id
+    Add wish of current user
 
-#### /unclaim/:wish
-Unclaim wish with id
+* /claim/:wish
+
+    Claim wish with id
+
+* /unclaim/:wish
+
+    Unclaim wish with id
 
 ### put:
-#### /:wish
-Update wish with ID
+* /:wish
+
+    Update wish with ID
 
 ### delete:
-#### /:wish
-Remove wish from current user's wishes
+* /:wish
+
+    Remove wish from current user's wishes
 
 ## Groups
 /groups
 
 ### get:
-#### /
-Get groups with current user
+* /
+
+    Get groups with current user
 
 ### post:
-#### /
-Add group
+* /
 
-#### /:group/users/:user 
-Add user to group
+    Add group
+
+* /:group/users/:user 
+
+    Add user to group
 
 ### put:
-#### /:group
-Update group with id
+* /:group
+
+    Update group with id
 
 ### delete:
-#### /:group
-remove group
+* /:group
+
+    remove group
