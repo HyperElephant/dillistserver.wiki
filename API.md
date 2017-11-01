@@ -4,11 +4,8 @@ prefix: /api
 ## Profiles
 prefix: /profiles
 ### Get
-
 #### /:username
-
 ### Post
- 
 #### /:username/friend
 Add user with username as friend to current user
 #### /:username/delete
@@ -33,11 +30,11 @@ Update user with id
 #### /users/login
 Login user
 #### /users
-Add user
+Register user
+
 ## Wishes
 prefix: /wishes
 ### Get
-
 #### /
 Get wishes of current user
 #### /user/:user
@@ -47,7 +44,6 @@ Get claimed wishes of current user
 ### Post 
 #### /
 Add wish of current user
-
 #### /:wish/claim
 Claim wish with id
 #### /:wish/unclaim
