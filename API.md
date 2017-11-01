@@ -35,6 +35,7 @@ Errors:
 Register user
 Errors:
 409: Username taken
+
 406: Password restrictions not met
 
 ## Wishes
