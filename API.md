@@ -29,8 +29,13 @@ Update user with id
 ### Post
 #### /users/login
 Login user
+Errors:
+401: Wrong Username/Password Combination
 #### /users
 Register user
+Errors:
+409: Username taken
+406: Password restrictions not met
 
 ## Wishes
 prefix: /wishes
