@@ -30,7 +30,7 @@ Get all users
 #### /:user
 Update user with id
 ### Post
-#### /user/login
+#### /users/login
 Login user
 #### /users
 Add user
